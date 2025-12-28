@@ -32,5 +32,5 @@ I took the following actions on specific extensions that posed potential risks:
 
 ## 4. Evidence
 *(Screenshot of the initial extension audit)*
-![Extensions Audit] <img width="424" height="621" alt="image" src="https://github.com/user-attachments/assets/7053175a-65a8-4b7b-b463-4e042fd521f7" />
+<img width="424" height="621" alt="image" src="https://github.com/user-attachments/assets/7053175a-65a8-4b7b-b463-4e042fd521f7" />
 
